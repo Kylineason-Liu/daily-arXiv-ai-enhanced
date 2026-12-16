@@ -1,0 +1,30 @@
+{
+  "announcement_date": "2026-12-16",
+  "categories": {
+    "cs.RO": {
+      "New submissions": 93,
+      "Cross-lists": 17
+    },
+    "cs.AI": {
+      "New submissions": 128,
+      "Cross-lists": 170
+    },
+    "cs.LG": {
+      "New submissions": 119,
+      "Cross-lists": 129
+    },
+    "eess.SY": {
+      "New submissions": 27,
+      "Cross-lists": 13
+    },
+    "cs.CV": {
+      "New submissions": 197,
+      "Cross-lists": 37
+    }
+  },
+  "total_unique": 737,
+  "model": "gpt-6.1-sol",
+  "language": "Chinese",
+  "sample": false,
+  "generated_at": "2026-12-17T01:47:56.396157+08:00"
+}
